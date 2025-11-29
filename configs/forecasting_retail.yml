@@ -1,0 +1,11 @@
+forecasting:
+  n_samples: 20000
+  n_stores: 10
+  n_items: 100
+  random_state: 42
+  test_size: 0.2
+  model_type: "random_forest"
+  model_params:
+    n_estimators: 200
+    max_depth: 12
+    random_state: 42
